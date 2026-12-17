@@ -5,7 +5,7 @@
 **Natureza:** Simulação local executada com Python, sem ataques a serviços externos.
 
 ## Resumo
-Este repositório documenta uma simulação **executada** de tentativas de autenticação em três modelos didáticos: FTP, formulário web semelhante ao cenário de login do DVWA e password spraying em usuários de um serviço SMB simulado. O código roda localmente, sem rede e sem credenciais reais.
+Este repositório documenta uma simulação **executada** de tentativas de autenticação em três modelos didáticos: FTP, formulário web semelhante ao cenário de login do DVWA e password spraying em usuários de um serviço SMB simulado.
 
 ## Como reproduzir
 Requer Python 3.9+ e nenhuma dependência externa:
