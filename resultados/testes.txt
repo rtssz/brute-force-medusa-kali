@@ -1,0 +1,8 @@
+test_ftp (test_simulacao.TesteSimulacao.test_ftp) ... ok
+test_smb (test_simulacao.TesteSimulacao.test_smb) ... ok
+test_web (test_simulacao.TesteSimulacao.test_web) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

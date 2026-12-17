@@ -1,0 +1,74 @@
+{
+  "tipo": "simulacao_offline",
+  "servicos_reais": false,
+  "cenarios": {
+    "ftp_modelo": [
+      {
+        "usuario": "aluno",
+        "senha_testada": "[REDACTED]",
+        "resultado": "falha"
+      },
+      {
+        "usuario": "aluno",
+        "senha_testada": "[REDACTED]",
+        "resultado": "falha"
+      },
+      {
+        "usuario": "aluno",
+        "senha_testada": "[REDACTED]",
+        "resultado": "sucesso"
+      }
+    ],
+    "web_modelo": [
+      {
+        "usuario": "aluno",
+        "senha_testada": "[REDACTED]",
+        "resultado": "falha"
+      },
+      {
+        "usuario": "aluno",
+        "senha_testada": "[REDACTED]",
+        "resultado": "falha"
+      },
+      {
+        "usuario": "aluno",
+        "senha_testada": "[REDACTED]",
+        "resultado": "bloqueado"
+      }
+    ],
+    "smb_modelo": [
+      {
+        "usuario": "ana",
+        "senha_testada": "[REDACTED]",
+        "resultado": "falha"
+      },
+      {
+        "usuario": "bruno",
+        "senha_testada": "[REDACTED]",
+        "resultado": "sucesso"
+      },
+      {
+        "usuario": "carla",
+        "senha_testada": "[REDACTED]",
+        "resultado": "falha"
+      }
+    ]
+  },
+  "resumo": {
+    "ftp_modelo": {
+      "tentativas": 3,
+      "sucessos": 1,
+      "bloqueios": 0
+    },
+    "web_modelo": {
+      "tentativas": 3,
+      "sucessos": 0,
+      "bloqueios": 1
+    },
+    "smb_modelo": {
+      "tentativas": 3,
+      "sucessos": 1,
+      "bloqueios": 0
+    }
+  }
+}
