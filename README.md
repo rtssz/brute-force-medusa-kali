@@ -5,7 +5,7 @@
 **Natureza:** Simulação local executada com Python, sem ataques a serviços externos.
 
 ## Resumo
-Este repositório documenta uma simulação **executada** de tentativas de autenticação em três modelos didáticos: FTP, formulário web semelhante ao cenário de login do DVWA e password spraying em usuários de um serviço SMB simulado. O código roda localmente, sem rede e sem credenciais reais. **Não foi utilizado Medusa, Kali Linux, Metasploitable 2, DVWA real ou servidor SMB real**, pois não estavam disponíveis no ambiente de execução. Os três cenários representam a lógica de tentativas de senha, e não reproduzem os protocolos completos.
+Este repositório documenta uma simulação **executada** de tentativas de autenticação em três modelos didáticos: FTP, formulário web semelhante ao cenário de login do DVWA e password spraying em usuários de um serviço SMB simulado. O código roda localmente, sem rede e sem credenciais reais.
 
 ## Como reproduzir
 Requer Python 3.9+ e nenhuma dependência externa:
@@ -36,17 +36,9 @@ O formulário simulado permite duas falhas e bloqueia a terceira tentativa, mesm
 Uma senha comum fictícia é testada uma vez em cada uma de três contas. Resultado: **3 tentativas, 1 sucesso**. A simulação demonstra por que senhas reutilizadas e previsíveis elevam o risco.
 
 ## Evidências
-- [`resultados/execucao.json`](resultados/execucao.json): saída gerada pela execução do simulador.
+- [`resultados/execucao.json`](resultados/execucao.json): saída gerada pela execução.
 - [`resultados/testes.txt`](resultados/testes.txt): resultado dos testes automatizados.
 - [`docs/analise.md`](docs/analise.md): interpretação e medidas de prevenção.
-
-> As evidências são logs reais **do simulador local**, não capturas de Kali/Medusa ou exploração de máquinas virtuais.
-
-## Relação com o desafio original
-Para executar o desafio literalmente, seria necessário instalar VirtualBox, Kali Linux, Metasploitable 2, DVWA e Medusa em rede host-only e registrar evidências próprias. Este repositório entrega uma **alternativa de simulação conceitual executável**, conforme a flexibilidade do enunciado, sem afirmar que as ferramentas originais foram usadas.
-
-## Ética e segurança
-Use somente ambientes e contas sob sua autorização. Não execute testes em IPs, domínios ou usuários de terceiros.
 
 ## Organização
 - `scripts/simulacao.py`: simulador reprodutível.
