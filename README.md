@@ -2,7 +2,7 @@
 
 **Autor:** Robert dos Santos Souza  
 **Trilha:** DIO | Kali Linux e Medusa  
-**Natureza:** simulação local executada com Python, sem ataques a serviços externos.
+**Natureza:** Simulação local executada com Python, sem ataques a serviços externos.
 
 ## Resumo
 Este repositório documenta uma simulação **executada** de tentativas de autenticação em três modelos didáticos: FTP, formulário web semelhante ao cenário de login do DVWA e password spraying em usuários de um serviço SMB simulado. O código roda localmente, sem rede e sem credenciais reais. **Não foi utilizado Medusa, Kali Linux, Metasploitable 2, DVWA real ou servidor SMB real**, pois não estavam disponíveis no ambiente de execução. Os três cenários representam a lógica de tentativas de senha, e não reproduzem os protocolos completos.
